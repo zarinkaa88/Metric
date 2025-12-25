@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 940px;
+    margin: 0 auto;
+}
+.header{
+    padding: 17px 0 35px;
+}
+.header-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-menu{
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+}
+.header-item{
+    cursor: pointer;
+    color: rgba(34, 34, 34, 1);
+    font-family: Roboto,sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: left;
+}
+.header-title{
+    font-family: Roboto Slab, serif;
+    color: rgba(28, 28, 28, 1);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: left;
+}
+.header-block-right{
+    display: flex;
+    gap: 50px;
+}
+/*header-end*/
+.first{
+   background-image: url("./img/img1.png") ;
+}
+.first-title{
+    padding: 70px 0 21px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Roboto, sans-serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 44px;
+    text-align: left;
+}
+.first-text{
+    padding:  0 0 21px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Roboto, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    text-align: left;
+}
+.first-text1{
+    display: inline-block;
+    color: rgba(255, 255, 255, 1);
+    background: black;
+    padding: 15px 25px ;
+    margin-right: 24px;
+
+}
+.first-text2{
+    display: inline-block;
+    padding: 34px 0 101px;
+}
+.first-block{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.first-box-right{
+    gap: 70px;
+}
+/*first-end*/
+.second{
+    background: rgba(62, 92, 80, 1);;
+}
+.second-text{
+    padding: 28px 0 0 ;
+    color: rgba(255, 255, 255, 0.31);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+.second-block{
+    display: flex;
+    gap: 30px ;
+}
+.second-img{
+    padding: 0 0 38px;
+}
+/*second-end*/
+.third-title{
+    padding: 70px 0 10px ;
+    color: rgba(51, 51, 51, 1);
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 36px;
+    text-align: center;
+}
+.third-text{
+    padding: 0 0 70px;
+    color: rgba(51, 51, 51, 1);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+.third-block {
+    display: flex;
+    flex-wrap: wrap;
+}
+.third-box {
+    padding: 0 20px 45px;
+}
+.third-box-title{
+    padding: 11px 0 17px;
+    color: rgba(51, 51, 51, 1);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: left;
+}
+.third-box-text{
+    padding: 0 50px 0 0;
+    color: rgba(51, 51, 51, 1);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: left;
+}
+/*third-end*/
+.four-block {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.four-img {
+    padding: 71px 0 11px;
+}
+.four-title{
+    padding: 0 0 17px;
+    color: rgba(51, 51, 51, 1);
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.four-text{
+    padding: 0 0 74px;
+    color: rgba(51, 51, 51, 1);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+/*four-end*/
+.five{
+    background: rgba(221, 231, 237, 1);
+}
+.five-title{
+    padding: 70px 0 10px;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 36px;
+    text-align: center;
+}
+.five-text{
+    padding: 0 0 70px;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+.five-block{
+    display: flex;
+    justify-content: space-between;
+}
+.five-box{
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 1);
+}
+.five-box-title{
+    padding: 16px 135px 15px 17px;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: left;
+}
+p > span {
+    /*padding: 0 0 0 17px ;*/
+    color: rgba(72, 159, 217, 1);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 22px;
+}
+.five-box-text {
+    padding: 10px 0 0 17px ;
+}
+.five-box-text1{
+    padding: 10px 0 0 17px  ;
+    text-decoration: underline rgba(219, 219, 219, 1) ;
+    text-underline-offset: 13px;
+}
+.five-box-text2{
+    padding: 26px 0 0 17px;
+}
+.five-box-btn {
+    color: rgba(255, 255, 255, 1);
+    background: rgba(0, 0, 0, 1);
+    padding: 12px 40px ;
+    margin: 19px 17px;
+    border-radius: 5px;
+    cursor: pointer ;
+}
+.five-text2{
+    padding: 19px 0 71px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+/*five-end*/
+.six-title{
+    padding: 70px 0 35px;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 36px;
+    text-align: center;
+}
+.six-text{
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 31px;
+    text-align: center;
+}
+.six-img{
+    display: flex;
+    padding: 22px 0 12px;
+    justify-content: center;
+}
+.six-text2{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+.six-text3{
+    padding: 0 0 71px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+}
+/*six-end*/
+.seven{
+    background: rgba(161, 191, 212, 1);
+}
+.seven-block{
+    display: flex;
+}
+/*seven-end*/
+.footer{
+    background: rgba(43, 44, 46, 1);
+}
+.footer-first-block{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-first-title{
+    padding: 35px 0 25px;
+    color: rgba(230, 234, 237, 1);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 22px;
+}
+.footer-first-text{
+    color: rgba(147, 149, 150, 1);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+.footer-first-img{
+    padding: 28px 11px 44px 0;
+}
+.footer-first-title1{
+    padding: 41px 0 0 ;
+    color: rgba(228, 232, 235, 1);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: uppercase;
+}
+/*first-end*/
+.footer-second{
+    background: rgba(28, 29, 31, 1);
+    padding: 19px;
+}
+.footer-second-text{
+    color: rgba(147, 149, 150, 1);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: left;
+}
